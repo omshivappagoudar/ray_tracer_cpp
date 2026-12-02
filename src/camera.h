@@ -120,8 +120,9 @@ class camera {
 
             point3 ray_origin = (defocus_angle <= 0) ? camera_center : defocus_disk_sample();
             vec3 ray_direction = pixel_sample - ray_origin;
+            double ray_time = random_double(); // Random time for motion blur
 
-            return ray(ray_origin, ray_direction);
+            return ray(ray_origin, ray_direction, ray_time);
         }
 
         vec3 sample_square() const { // Returns a random point in the [-.5, .5] [-.5, .5] unit square
