@@ -4,10 +4,6 @@ A work-in-progress ray tracer following [Ray Tracing in One Weekend](https://ray
 
 This is my second C++ project. I am using it to learn C++, computer graphics, multi-file project organisation, CMake, and Git.
 
-## Current progress
-
-The program currently generates a 256 × 256 colour gradient in PPM format and reports scanline progress in the terminal. Ray tracing itself has not been implemented yet.
-
 - [x] Set up the CMake build
 - [x] Build and run using Ubuntu through WSL
 - [x] Generate and view a PPM image
@@ -15,8 +11,7 @@ The program currently generates a 256 × 256 colour gradient in PPM format and r
 - [x] Implement the vector utilities
 - [x] Add rays and a basic camera
 - [x] Render a sphere
-- [ ] Add materials and light scattering
-- [ ] Experiment with original scenes
+- [X] Add materials and light scattering
 
 ## Project files
 
