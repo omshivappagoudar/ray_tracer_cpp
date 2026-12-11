@@ -1,6 +1,6 @@
 ![Ray-traced spheres coloured by their surface normals](./image.png)
 
-*Rendered by the C++ ray tracer. Each sphere’s colour encodes its surface normals.*
+*Rendered by the C++ ray tracer.*
 
 # C++ Ray Tracer
 
