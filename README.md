@@ -1,6 +1,10 @@
+![Ray-traced spheres coloured by their surface normals](./image.png)
+
+*Rendered by the C++ ray tracer. Each sphere’s colour encodes its surface normals.*
+
 # C++ Ray Tracer
 
-A work-in-progress ray tracer following [Ray Tracing in One Weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html) by Peter Shirley, Trevor David Black, and Steve Hollasch.
+A ray tracer following [Ray Tracing in One Weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html) by Peter Shirley, Trevor David Black, and Steve Hollasch.
 
 This is my second C++ project. I am using it to learn C++, computer graphics, multi-file project organisation, CMake, and Git.
 
